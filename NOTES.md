@@ -24,3 +24,5 @@
 **What worked**: one pass with largest/second trackers, None to "unset" sentinel, explicit guard so an old maximum only demotes to second when it beats the current second, and v == largest duplicates ignored.
 **Decision**: None for anything fewer than two unique values.
 
+## Transfer Fee Calculator
+**What was hard**: 
