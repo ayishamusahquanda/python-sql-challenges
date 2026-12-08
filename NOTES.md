@@ -28,6 +28,14 @@
 **What was hard**: 
 
 
+## Compress And Restore
+**What was hard**: Counts with more than one digit. My decoder first needs to read several digits, because 12 a's is encoded as a12.
+Remembering to save the last group after the loop ends, since the loop only saves a group when the character changes.
+Seeing that digit inputs break the format, because the encoded text can't tell a character from a count.
+**What worked**: Testing with digit inputs and a bulk test over every short string, which gave a number (about 93% broken) instead of a guess.
+Adding a ; after each count in an optional safe version, which fixed every case I tried.
+**Answer to the brief**: No. Decoding gives back the original only when the input contains no digits. With digits, the encoded text is ambiguous, because "a111" could mean "a once, then 1 once" or "a, 111 times". The only digit input that survived was a lone '1', and only by luck.
+
 ## Two Numbers That Add Up
 **Approach**: I used two solutions: one that checks every pair (slow), and one that walks the list once with a dictionary (fast).
 I ran both against a set of tests (duplicates, negatives, no answer, empty list, single number) and they passed.

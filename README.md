@@ -18,6 +18,7 @@
 - [x] ch05 — Transfer Fee Calculator
 - [x] ch06 — Two Numbers That Add Up
 - [x] ch07 — Group The Anagrams
+- [x] ch08 — Compress And Restore
 - [X] ch12 — Mini Inventory
 
 ### SQL
