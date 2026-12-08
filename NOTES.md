@@ -94,3 +94,12 @@ I only made one custom error, with a vague "Not enough stock" message, and nothi
 **What worked**: Validating first: quantity, then unknown product, then enough stock, and only then changing the dictionary.
 Two custom errors (OutOfStockError, UnknownProductError) plus the built-in ValueError, with messages that say which product and how many are left.
 Testing with a list of orders that included every failure case, and comparing the final stock to a number I worked out by hand (3 + 4 - 2 = 5).
+
+
+
+
+
+
+
+## Newest Sign Ups
+**What I tried**: Using double quotes instead of single quotes.
