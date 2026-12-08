@@ -36,6 +36,16 @@ Seeing that digit inputs break the format, because the encoded text can't tell a
 Adding a ; after each count in an optional safe version, which fixed every case I tried.
 **Answer to the brief**: No. Decoding gives back the original only when the input contains no digits. With digits, the encoded text is ambiguous, because "a111" could mean "a once, then 1 once" or "a, 111 times". The only digit input that survived was a lone '1', and only by luck.
 
+## Clean The Phone Numbers
+**What was hard**: The numbers look very different but follow only a few layouts. Stripping everything except the digits first is what makes them comparable.
+Telling 233241234567 (country code) apart from a 9-digit number that starts with 233, which is why length is checked in the branches.
+Writing reasons that match the real problem. My first idea would have called +44... "too long", which is true but unhelpful.
+**What worked**: Splitting the work into check_phone (returns number or reason) and clean_phone (returns number or None), so the rejected list comes from the same logic as the cleaning.
+Testing the five numbers from the brief first, then extra messy cases (brackets, 00233, letters, empty, None).
+**Limits**: Network prefixes aren't validated, and I assumed 9 digits after the leading 0.
+
+
+
 ## Two Numbers That Add Up
 **Approach**: I used two solutions: one that checks every pair (slow), and one that walks the list once with a dictionary (fast).
 I ran both against a set of tests (duplicates, negatives, no answer, empty list, single number) and they passed.

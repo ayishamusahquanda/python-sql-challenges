@@ -19,6 +19,7 @@
 - [x] ch06 — Two Numbers That Add Up
 - [x] ch07 — Group The Anagrams
 - [x] ch08 — Compress And Restore
+- [x] ch09 — Clean The Phone Numbers
 - [X] ch12 — Mini Inventory
 
 ### SQL
