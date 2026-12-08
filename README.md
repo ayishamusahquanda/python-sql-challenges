@@ -21,6 +21,7 @@
 - [x] ch08 — Compress And Restore
 - [x] ch09 — Clean The Phone Numbers
 - [x] ch10 — Account Balance Tracker
+- [x] ch11 — Merge Two Sorted Lists
 - [X] ch12 — Mini Inventory
 
 ### SQL

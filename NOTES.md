@@ -53,6 +53,14 @@ Testing a case with a balance of exactly zero, an unknown type, a negative amoun
 **Limits**: Dates must be in YYYY-MM-DD form.
 Bad rows stop the whole calculation instead of being skipped.
 
+## Merge Two Sorted Lists
+**What was hard**: Remembering what happens when one list runs out before the other, which is the job of the two extend lines.
+Making sure the empty-list cases work without special code.
+**What worked**: Using one pointer per list instead of removing items from the front (which would change the inputs).
+Testing the edge cases by hand, then 1,000 random cases against Python's built-in sorting.
+**Limits*: The inputs must already be sorted. If they aren't, the output won't be sorted either, and the function doesn't check.
+It does about as many steps as there are items in both lists combined, which is the best you can do since every item must be looked at.
+
 ## Two Numbers That Add Up
 **Approach**: I used two solutions: one that checks every pair (slow), and one that walks the list once with a dictionary (fast).
 I ran both against a set of tests (duplicates, negatives, no answer, empty list, single number) and they passed.
