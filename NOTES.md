@@ -25,8 +25,20 @@
 **Decision**: None for anything fewer than two unique values.
 
 ## Transfer Fee Calculator
-**What was hard**: 
+**What was hard**: Using math.isinstance before knowing what it does and the isntace where amount is an integer, boolean or float.
+**What I tried**: I defined the function first with the amount and fee for amount <= 100 and amount <= 500
+**What worked**: Typing the instance and error definitions before the fee to get from a specific amount.
 
+## Two Numbers That Add Up
+**What was hard**: Understanding why I needed to import time.
+Seeing why the second solution is faster. Searching a list for a partner means walking it again every time, while a dictionary finds it straight away.
+The order of steps in the fast version: it has to check complement in seen before adding the current number, or a number can pair with itself.
+Waiting for the 100,000 run. It looked frozen for over three minutes, but it was just doing about 5 billion checks.
+**What I tried**: I compared every pair of numbers.
+**What worked**: Testing both versions on edge cases first: duplicates, negative numbers, no answer, an empty list and a single number.
+Comparing the answers by checking that the two numbers add up, since both versions can return different valid pairs.
+Timing at growing sizes before the 100,000 run, which let me predict about 190 s. The real run took 198 s.
+A worst-case list where the only matching pair is at the very end, so both versions had to do their maximum work.
 
 ## Compress And Restore
 **What was hard**: Counts with more than one digit. My decoder first needs to read several digits, because 12 a's is encoded as a12.
