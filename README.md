@@ -15,6 +15,9 @@
 - [x] ch02 — Most Common Word
 - [x] ch03 — Palindrome
 - [x] ch04 — Second Largest
+- [x] ch05 — Transfer Fee Calculator
+- [x] ch07 — Group The Anagrams
+- [X] ch12 — Mini Inventory
 
 ### SQL
 - [ ] ch01 — ...

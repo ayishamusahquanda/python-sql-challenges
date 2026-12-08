@@ -26,3 +26,20 @@
 
 ## Transfer Fee Calculator
 **What was hard**: 
+
+
+
+
+
+## Mini Inventory
+**What was hard**: Learning that raise and try/except work as a pair: sell raises the error, and the calling code catches it.
+Spotting a bug that doesn't crash. 
+A negative order was accepted as a sale and increased the stock.
+Order of checks. 
+I first put the quantity check after stock[product] -= quantity, so the "Sale failed" message appeared but the stock had already changed (that's how I ended up with apple: 8).
+**What I tried**: I wrote sell to compare quantity > product, which compares a number to a word instead of to the stock level.
+I called sell("banana", 5) directly with no try/except, so the first error would have stopped the whole program.
+I only made one custom error, with a vague "Not enough stock" message, and nothing for unknown products.
+**What worked**: Validating first: quantity, then unknown product, then enough stock, and only then changing the dictionary.
+Two custom errors (OutOfStockError, UnknownProductError) plus the built-in ValueError, with messages that say which product and how many are left.
+Testing with a list of orders that included every failure case, and comparing the final stock to a number I worked out by hand (3 + 4 - 2 = 5).
