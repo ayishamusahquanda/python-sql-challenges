@@ -44,7 +44,14 @@ Writing reasons that match the real problem. My first idea would have called +44
 Testing the five numbers from the brief first, then extra messy cases (brackets, 00233, letters, empty, None).
 **Limits**: Network prefixes aren't validated, and I assumed 9 digits after the leading 0.
 
-
+## Account Balance Tracker
+**What was hard**: Deciding what to do with an unknown type, since the brief doesn't give the answer. I chose to stop with a clear error and explained why.
+Deciding what "first" means when the list might be out of order. I sorted by date and kept same-day order.
+Floating-point money errors, which is why I used Decimal.
+**What worked**: Checking all rows before calculating anything.
+Testing a case with a balance of exactly zero, an unknown type, a negative amount, an unsorted list and an empty list.
+**Limits**: Dates must be in YYYY-MM-DD form.
+Bad rows stop the whole calculation instead of being skipped.
 
 ## Two Numbers That Add Up
 **Approach**: I used two solutions: one that checks every pair (slow), and one that walks the list once with a dictionary (fast).
