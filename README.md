@@ -16,6 +16,7 @@
 - [x] ch03 — Palindrome
 - [x] ch04 — Second Largest
 - [x] ch05 — Transfer Fee Calculator
+- [x] ch06 — Two Numbers That Add Up
 - [x] ch07 — Group The Anagrams
 - [X] ch12 — Mini Inventory
 

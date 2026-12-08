@@ -28,7 +28,13 @@
 **What was hard**: 
 
 
-
+## Two Numbers That Add Up
+**Approach**: I used two solutions: one that checks every pair (slow), and one that walks the list once with a dictionary (fast).
+I ran both against a set of tests (duplicates, negatives, no answer, empty list, single number) and they passed.
+**What was hard**: Understanding why the dictionary version is faster, and why it has to check complement in seen before adding the current number.
+Waiting about 3 minutes for the 100,000-number run of the slow version.
+**What worked**: Timing at growing sizes (1,000 up to 16,000) before the big run. Each doubling made the slow version about 4 times slower.
+On 100,000 numbers: slow version 197.99 s, fast version 0.00963 s, about 20,565 times quicker, with both returning (99998, 99999).
 
 
 ## Mini Inventory
