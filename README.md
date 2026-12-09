@@ -26,5 +26,14 @@
 
 ### SQL
 - [x] ch01 — Newest Sign ups
-- [ ] ch02 — ...
-- [ ] ch03 — ...
+- [x] ch02 — Price Filter
+- [x] ch03 — Orders per Status
+- [x] ch04 — Total Revenue
+- [x] ch05 — Customers per Region
+- [x] ch06 — Revenue by Category and Month
+- [x] ch07 — Customers Who Never Ordered
+- [x] ch08 — Products Never sold
+- [x] ch09 — Biggest Spenders
+- [x] ch10 — Above Average Customers
+- [x] ch11 — Largest Baskets
+- [x] ch12 — Return Rate by Product

@@ -98,8 +98,3 @@ Testing with a list of orders that included every failure case, and comparing th
 
 
 
-
-
-
-## Newest Sign Ups
-**What I tried**: Using double quotes instead of single quotes.
