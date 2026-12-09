@@ -1,8 +1,3 @@
---Above-average customers
---Average order value per customer, and then only the customers whose average is above the average of
---all orders.
-
-
 WITH CustomerOrderValues AS (
     SELECT o.order_id, 
             o.customer_id,
